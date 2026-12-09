@@ -1,0 +1,18 @@
+/*
+Theme Name: Physiora
+Theme URI: https://nour-hb.vercel.app/
+Author: Nour El Houda Bouajila
+Author URI: https://nour-hb.vercel.app/
+Description: Complete multipage WordPress theme for Physiora Physiotherapy and Rehab, Hamilton, Ontario. Light-first modern design, dark mode toggle, smooth animations, real team photos, service finder quiz, direct billing and insurance info, full SEO and a working booking form. Built as a client-ready demo.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: physiora
+Tags: physiotherapy, clinic, light, dark, responsive, custom-logo, featured-images
+*/
+/* The demo styles are inlined in index.php (front-page template). This file
+   carries the theme header only, plus a small safety net. */
+body { margin: 0; }
